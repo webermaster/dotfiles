@@ -20,3 +20,6 @@ export BREW_HOME=~/Developer/homebrew
 
 #ADD ENVIRONMENT VARIABLES TO THE PATH
 export PATH=${BREW_HOME}/bin:${GOPATH}/bin:$(${BREW_HOME}/bin/brew --prefix rustup)/bin:$(${BREW_HOME}/bin/ghcup whereis bindir):${PATH}
+
+# Created by `pipx` on 2026-07-16 19:37:44
+export PATH="$PATH:/Users/Kevin/.local/bin"

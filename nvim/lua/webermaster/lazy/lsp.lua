@@ -11,6 +11,7 @@ return {
       'hrsh7th/nvim-cmp',
       'saadparwaiz1/cmp_luasnip',
       'L3MON4D3/LuaSnip',
+      'rafamadriz/friendly-snippets',
       'j-hui/fidget.nvim'
     },
     config = function()
@@ -19,6 +20,7 @@ return {
       local autocmd = vim.api.nvim_create_autocmd
       local keymap = vim.keymap.set
 
+      require('luasnip.loaders.from_vscode').lazy_load()
       local cmp = require('cmp')
       local cmp_lsp = require('cmp_nvim_lsp')
       local capabilities = vim.tbl_deep_extend(

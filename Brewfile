@@ -1,4 +1,3 @@
-tap "homebrew/bundle"
 tap "hashicorp/tap"
 tap "fluxcd/tap"
 tap "charmbracelet/tap"

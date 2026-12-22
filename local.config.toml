@@ -1,7 +1,7 @@
 
 model = "inkling-2-mini:26b-a5b-dflash2-nvfp4"
 model_provider = "macmini"
-model_context_window = 32768
+model_context_window = 65536
 model_reasoning_effort = "high"
 approval_policy = "on-request"
 sandbox_mode = "workspace-write"
@@ -29,3 +29,6 @@ supports_websockets = false
 command = "uvx"
 args = ["--from", "searxng-mcp[mcp]", "searxng-mcp"]
 env = { SEARXNG_URL = "http://mini.home:11435" }
+
+[tui]
+status_line = ["context-remaining", "used-tokens"]

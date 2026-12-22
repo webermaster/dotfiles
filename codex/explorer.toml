@@ -1,0 +1,7 @@
+name = "explorer"
+description = "Read-only subagent for searching files, mapping dependencies, and gathering context."
+model = "mlx-community/NVIDIA-Nemotron-3-Nano-30B-A3B-4bit"
+model_provider = "mlx"
+model_reasoning_effort = "low"
+sandbox_mode = "read-only"
+

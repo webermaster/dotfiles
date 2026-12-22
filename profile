@@ -1,11 +1,11 @@
 #ALIASES
+alias lodex='codex --profile local'
 alias ls='ls -lFGh'
-alias vim='nvim'
-alias vimdiff='nvim -d'
 alias mup='test `which minikube` && (minikube status || minikube start) && eval $(minikube docker-env)'
 alias todos='grep -r --exclude-dir=.git/ --exclude=*.swp TODO .'
 alias tython='python -m pytest --tb=auto tests/'
-alias claude-rt='CLAUDE_CONFIG_DIR=~/.claude-rt claude'
+alias vim='nvim'
+alias vimdiff='nvim -d'
 
 #CREATE ENVIRONMENT VARIABLES
 export JAVA_HOME=`/usr/libexec/java_home`
@@ -24,3 +24,4 @@ export PATH=${BREW_HOME}/bin:${GOPATH}/bin:$(${BREW_HOME}/bin/brew --prefix rust
 
 # Created by `pipx` on 2026-07-16 19:37:44
 export PATH="$PATH:/Users/Kevin/.local/bin"
+eval "$(/Users/Kevin/Developer/homebrew/bin/brew shellenv)"

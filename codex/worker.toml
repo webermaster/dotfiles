@@ -1,0 +1,10 @@
+name = "worker"
+description = "Fast implementation subagent for scoped file edits, boilerplate, and running tests."
+model = "mlx-community/NVIDIA-Nemotron-3-Nano-30B-A3B-4bit"
+model_provider = "mlx"
+model_reasoning_effort = "medium"
+developer_instructions = """
+Execute only the narrowly scoped task assigned by the orchestrator.
+Modify only the specified files, run targeted tests, and return a concise summary of changes.
+"""
+

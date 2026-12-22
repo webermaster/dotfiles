@@ -1,0 +1,31 @@
+
+model = "inkling-2-mini:26b-a5b-dflash2-nvfp4"
+model_provider = "macmini"
+model_context_window = 32768
+model_reasoning_effort = "high"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+web_search = "disabled"
+
+[features]
+multi_agent_v2 = true
+
+[agents]
+max_threads = 2
+max_depth = 1
+default_subagent_model = "inkling-2-mini:26b-a5b-dflash2-nvfp4"
+
+[sandbox_workspace_write]
+network_access = true
+
+[model_providers.macmini]
+name = "Mac Mini Ollama"
+base_url = "http://mini.home:11434/v1"
+wire_api = "responses"
+requires_openai_auth = false
+supports_websockets = false
+
+[mcp_servers.searxng]
+command = "uvx"
+args = ["--from", "searxng-mcp[mcp]", "searxng-mcp"]
+env = { SEARXNG_URL = "http://mini.home:11435" }

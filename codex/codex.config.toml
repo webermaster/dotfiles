@@ -1,0 +1,30 @@
+
+model = "gemma4:26b-mlx"
+model_provider = "macmini"
+model_context_window = 131072
+model_reasoning_effort = "high"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+web_search = "disabled"
+
+[features]
+multi_agent_v2 = true
+
+[agents]
+max_threads = 4
+max_depth = 1
+default_subagent_model = "gemma4:12b-mlx"
+
+[sandbox_workspace_write]
+network_access = true
+
+[model_providers.macmini]
+name = "Mac Mini Ollama"
+base_url = "http://mini.home:11434/v1"
+wire_api = "responses"
+requires_openai_auth = false
+
+[mcp_servers.searxng]
+command = "uvx"
+args = ["--from", "searxng-mcp[mcp]", "searxng-mcp"]
+env = { SEARXNG_URL = "http://mini.home:11435" }
